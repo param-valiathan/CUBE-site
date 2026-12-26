@@ -97,7 +97,7 @@
     <p>DeepLabCut finds body points in every frame, with a ready-made SuperAnimal model that can be adapted to your videos, or with your own model. Impossible jumps are removed, very short gaps are filled and marked. Calibrated cameras are combined into 3D points in mm.</p>
 
     <h3 id="s-discover">3. Discover</h3>
-    <p>For every 0.1 s, CUBE calculates distances, speeds and turning in coordinates that move with the animal, and averages them over several window lengths. K-means groups all moments into clusters. The centres of 20 runs are pooled, so the result depends little on the random start, and CUBE reports how repeatable it is. Mixed clusters are split. A hidden Markov model removes flicker. The original approach with UMAP and HDBSCAN is available as an option.</p>
+    <p>For every 0.1 s, CUBE calculates distances, speeds and turning in coordinates that move with the animal, and averages them over several window lengths. K-means groups all moments into clusters. The centres of 20 runs are pooled, so the result depends little on the random start, and CUBE reports how repeatable it is. Mixed clusters are split, and small clusters are added for rare behaviours that last. A hidden Markov model removes flicker. The original approach with UMAP and HDBSCAN is available as an option.</p>
 
     <h3 id="s-annotate">4. Annotate</h3>
     <p>You watch example videos of each cluster and name it once; the name applies to all recordings. With your own labels the clusters can follow your definitions, and CUBE reports the agreement on recordings that were left out.</p>
